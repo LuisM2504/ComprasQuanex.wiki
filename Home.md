@@ -2,8 +2,8 @@
 
 Bienvenido a la documentación oficial del Sistema de Compras para Quanex Ciudad Juárez.
 
-En esta Wiki encontrarás la información actualmente disponible sobre el proyecto.  
-La Tabla de Contenidos se actualizará conforme se incorporen más páginas.
+En esta Wiki encontrarás información actualizada del proyecto.  
+La Tabla de Contenidos se irá ampliando conforme se agreguen nuevas páginas.
 
 ---
 
@@ -29,4 +29,5 @@ La Tabla de Contenidos se actualizará conforme se incorporen más páginas.
 
 ## Notas
 
-Nuevas secciones del proyecto se agregarán a esta Tabla de Contenidos a medida que se publiquen en el Wiki del repositorio.
+Si agregas nuevas páginas a la Wiki, avísame y actualizo la Tabla de Contenidos para que todos los enlaces funcionen correctamente.
+
