@@ -1,4 +1,4 @@
-# ⚙️ Instalación – Sistema de Compras Quanex
+# Instalación – Sistema de Compras Quanex
 
 Este documento explica cómo instalar el ambiente de desarrollo, cómo ejecutar pruebas manuales y cómo desplegar la solución en un ambiente local o en la nube (como Heroku o servicios equivalentes).
 
@@ -9,8 +9,7 @@ Este documento explica cómo instalar el ambiente de desarrollo, cómo ejecutar 
 A continuación se describen los pasos necesarios para preparar un entorno funcional para desarrollar, compilar y ejecutar el Sistema de Compras Quanex.
 
 ---
-
-## ✔ 1. Instalar herramientas base
+## 1. Instalar herramientas base
 
 Se requieren las siguientes herramientas:
 
