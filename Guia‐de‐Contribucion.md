@@ -169,7 +169,7 @@ git branch -d feature/nombre-de-la-tarea
 Tu participación mejora el Sistema de Compras Quanex. Para dudas, contacta al administrador del repositorio.
 
 
-# 2. Clonar el repositorio
+Clonar el repositorio
 
 Para obtener el código fuente en tu máquina local:
 
